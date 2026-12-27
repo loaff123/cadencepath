@@ -1,0 +1,3121 @@
+{
+  "node": "v24.22.3",
+  "cpu": "AMD EPYC 9V74 80-Core Processor",
+  "platform": "linux",
+  "summary": {
+    "midpoint": {
+      "lowerPeak": 88,
+      "equalPeak": 40,
+      "allTied": 17,
+      "moreSteps": 45,
+      "higherTotal": 57
+    },
+    "greedy": {
+      "lowerPeak": 122,
+      "equalPeak": 6,
+      "allTied": 0,
+      "moreSteps": 3,
+      "higherTotal": 64
+    }
+  },
+  "stress": {
+    "optimal": {
+      "peak": 21943,
+      "steps": 1040,
+      "front": 6,
+      "total": 55829398,
+      "ms": 192.245,
+      "rssKiB": 48448
+    },
+    "midpoint": {
+      "peak": 26091,
+      "steps": 1226,
+      "front": 6,
+      "total": 49571740,
+      "ms": 159.111,
+      "rssKiB": 50332
+    },
+    "greedy": {
+      "peak": 48265,
+      "steps": 4231,
+      "front": 6,
+      "total": 57601121,
+      "ms": 25.323,
+      "rssKiB": 42952
+    }
+  },
+  "paired": [
+    {
+      "seed": 401,
+      "midpoint": {
+        "peak": 14426,
+        "steps": 25,
+        "front": 2,
+        "total": 272545,
+        "ms": 13.152
+      },
+      "greedy": {
+        "peak": 33268,
+        "steps": 38,
+        "front": 2,
+        "total": 636298,
+        "ms": 2.916
+      },
+      "optimal": {
+        "peak": 14426,
+        "steps": 15,
+        "front": 2,
+        "total": 362540,
+        "ms": 2.917
+      }
+    },
+    {
+      "seed": 402,
+      "greedy": {
+        "peak": 19806,
+        "steps": 57,
+        "front": 3,
+        "total": 214100,
+        "ms": 1.312
+      },
+      "optimal": {
+        "peak": 9257,
+        "steps": 23,
+        "front": 2,
+        "total": 211089,
+        "ms": 2.883
+      },
+      "midpoint": {
+        "peak": 14102,
+        "steps": 32,
+        "front": 2,
+        "total": 181408,
+        "ms": 7.079
+      }
+    },
+    {
+      "seed": 403,
+      "optimal": {
+        "peak": 10933,
+        "steps": 42,
+        "front": 4,
+        "total": 362369,
+        "ms": 7.389
+      },
+      "midpoint": {
+        "peak": 12074,
+        "steps": 40,
+        "front": 4,
+        "total": 315969,
+        "ms": 3.972
+      },
+      "greedy": {
+        "peak": 23369,
+        "steps": 73,
+        "front": 4,
+        "total": 409189,
+        "ms": 0.532
+      }
+    },
+    {
+      "seed": 404,
+      "midpoint": {
+        "peak": 19317,
+        "steps": 15,
+        "front": 1,
+        "total": 213793,
+        "ms": 3.127
+      },
+      "greedy": {
+        "peak": 32360,
+        "steps": 37,
+        "front": 5,
+        "total": 282019,
+        "ms": 0.353
+      },
+      "optimal": {
+        "peak": 10889,
+        "steps": 15,
+        "front": 2,
+        "total": 215824,
+        "ms": 3.086
+      }
+    },
+    {
+      "seed": 405,
+      "greedy": {
+        "peak": 10542,
+        "steps": 36,
+        "front": 3,
+        "total": 50831,
+        "ms": 0.63
+      },
+      "optimal": {
+        "peak": 6278,
+        "steps": 19,
+        "front": 4,
+        "total": 68767,
+        "ms": 4.426
+      },
+      "midpoint": {
+        "peak": 7088,
+        "steps": 17,
+        "front": 2,
+        "total": 125099,
+        "ms": 4.374
+      }
+    },
+    {
+      "seed": 406,
+      "optimal": {
+        "peak": 13544,
+        "steps": 24,
+        "front": 0,
+        "total": 362597,
+        "ms": 0.36
+      },
+      "midpoint": {
+        "peak": 15220,
+        "steps": 33,
+        "front": 0,
+        "total": 298182,
+        "ms": 0.462
+      },
+      "greedy": {
+        "peak": 19691,
+        "steps": 52,
+        "front": 0,
+        "total": 337725,
+        "ms": 0.115
+      }
+    },
+    {
+      "seed": 407,
+      "midpoint": {
+        "peak": 20295,
+        "steps": 20,
+        "front": 1,
+        "total": 457469,
+        "ms": 0.372
+      },
+      "greedy": {
+        "peak": 30495,
+        "steps": 39,
+        "front": 1,
+        "total": 435277,
+        "ms": 0.11
+      },
+      "optimal": {
+        "peak": 12051,
+        "steps": 32,
+        "front": 1,
+        "total": 292389,
+        "ms": 0.719
+      }
+    },
+    {
+      "seed": 408,
+      "greedy": {
+        "peak": 21252,
+        "steps": 44,
+        "front": 2,
+        "total": 110165,
+        "ms": 0.151
+      },
+      "optimal": {
+        "peak": 7091,
+        "steps": 20,
+        "front": 2,
+        "total": 165708,
+        "ms": 0.588
+      },
+      "midpoint": {
+        "peak": 7091,
+        "steps": 20,
+        "front": 2,
+        "total": 165708,
+        "ms": 0.821
+      }
+    },
+    {
+      "seed": 409,
+      "optimal": {
+        "peak": 10260,
+        "steps": 24,
+        "front": 3,
+        "total": 246779,
+        "ms": 1.038
+      },
+      "midpoint": {
+        "peak": 10374,
+        "steps": 28,
+        "front": 3,
+        "total": 196881,
+        "ms": 0.644
+      },
+      "greedy": {
+        "peak": 34223,
+        "steps": 43,
+        "front": 3,
+        "total": 648928,
+        "ms": 0.285
+      }
+    },
+    {
+      "seed": 410,
+      "midpoint": {
+        "peak": 11681,
+        "steps": 25,
+        "front": 4,
+        "total": 248377,
+        "ms": 0.816
+      },
+      "greedy": {
+        "peak": 19317,
+        "steps": 51,
+        "front": 4,
+        "total": 225914,
+        "ms": 0.268
+      },
+      "optimal": {
+        "peak": 8653,
+        "steps": 34,
+        "front": 4,
+        "total": 199457,
+        "ms": 0.844
+      }
+    },
+    {
+      "seed": 411,
+      "greedy": {
+        "peak": 21943,
+        "steps": 54,
+        "front": 5,
+        "total": 433039,
+        "ms": 0.405
+      },
+      "optimal": {
+        "peak": 20295,
+        "steps": 7,
+        "front": 4,
+        "total": 607795,
+        "ms": 1.875
+      },
+      "midpoint": {
+        "peak": 20295,
+        "steps": 19,
+        "front": 5,
+        "total": 503175,
+        "ms": 1.396
+      }
+    },
+    {
+      "seed": 412,
+      "optimal": {
+        "peak": 13870,
+        "steps": 27,
+        "front": 4,
+        "total": 348477,
+        "ms": 1.156
+      },
+      "midpoint": {
+        "peak": 17456,
+        "steps": 30,
+        "front": 3,
+        "total": 223305,
+        "ms": 1.097
+      },
+      "greedy": {
+        "peak": 21717,
+        "steps": 58,
+        "front": 3,
+        "total": 229078,
+        "ms": 0.182
+      }
+    },
+    {
+      "seed": 413,
+      "midpoint": {
+        "peak": 23578,
+        "steps": 14,
+        "front": 0,
+        "total": 627611,
+        "ms": 0.368
+      },
+      "greedy": {
+        "peak": 31255,
+        "steps": 31,
+        "front": 0,
+        "total": 753107,
+        "ms": 0.187
+      },
+      "optimal": {
+        "peak": 22369,
+        "steps": 15,
+        "front": 0,
+        "total": 599647,
+        "ms": 0.238
+      }
+    },
+    {
+      "seed": 414,
+      "greedy": {
+        "peak": 14485,
+        "steps": 35,
+        "front": 1,
+        "total": 72948,
+        "ms": 0.19
+      },
+      "optimal": {
+        "peak": 5473,
+        "steps": 25,
+        "front": 1,
+        "total": 68353,
+        "ms": 0.664
+      },
+      "midpoint": {
+        "peak": 6393,
+        "steps": 32,
+        "front": 0,
+        "total": 50089,
+        "ms": 0.532
+      }
+    },
+    {
+      "seed": 415,
+      "optimal": {
+        "peak": 11587,
+        "steps": 32,
+        "front": 2,
+        "total": 345479,
+        "ms": 0.719
+      },
+      "midpoint": {
+        "peak": 11913,
+        "steps": 44,
+        "front": 2,
+        "total": 287722,
+        "ms": 0.603
+      },
+      "greedy": {
+        "peak": 23813,
+        "steps": 63,
+        "front": 2,
+        "total": 362015,
+        "ms": 0.126
+      }
+    },
+    {
+      "seed": 416,
+      "midpoint": {
+        "peak": 7091,
+        "steps": 15,
+        "front": 3,
+        "total": 89398,
+        "ms": 0.619
+      },
+      "greedy": {
+        "peak": 7396,
+        "steps": 38,
+        "front": 3,
+        "total": 35796,
+        "ms": 0.108
+      },
+      "optimal": {
+        "peak": 7091,
+        "steps": 15,
+        "front": 3,
+        "total": 89398,
+        "ms": 0.661
+      }
+    },
+    {
+      "seed": 417,
+      "greedy": {
+        "peak": 17730,
+        "steps": 48,
+        "front": 0,
+        "total": 106736,
+        "ms": 0.324
+      },
+      "optimal": {
+        "peak": 6504,
+        "steps": 31,
+        "front": 0,
+        "total": 90503,
+        "ms": 1.031
+      },
+      "midpoint": {
+        "peak": 9305,
+        "steps": 28,
+        "front": 1,
+        "total": 201383,
+        "ms": 0.977
+      }
+    },
+    {
+      "seed": 418,
+      "optimal": {
+        "peak": 10374,
+        "steps": 24,
+        "front": 4,
+        "total": 259598,
+        "ms": 1.089
+      },
+      "midpoint": {
+        "peak": 14661,
+        "steps": 30,
+        "front": 3,
+        "total": 232427,
+        "ms": 1.008
+      },
+      "greedy": {
+        "peak": 16383,
+        "steps": 64,
+        "front": 5,
+        "total": 187506,
+        "ms": 0.261
+      }
+    },
+    {
+      "seed": 419,
+      "midpoint": {
+        "peak": 15500,
+        "steps": 32,
+        "front": 6,
+        "total": 286567,
+        "ms": 1.218
+      },
+      "greedy": {
+        "peak": 22181,
+        "steps": 73,
+        "front": 6,
+        "total": 365864,
+        "ms": 0.16
+      },
+      "optimal": {
+        "peak": 15500,
+        "steps": 21,
+        "front": 5,
+        "total": 396929,
+        "ms": 1.33
+      }
+    },
+    {
+      "seed": 420,
+      "greedy": {
+        "peak": 18618,
+        "steps": 42,
+        "front": 0,
+        "total": 131178,
+        "ms": 0.143
+      },
+      "optimal": {
+        "peak": 18618,
+        "steps": 18,
+        "front": 0,
+        "total": 375996,
+        "ms": 0.322
+      },
+      "midpoint": {
+        "peak": 18618,
+        "steps": 18,
+        "front": 0,
+        "total": 386540,
+        "ms": 0.271
+      }
+    },
+    {
+      "seed": 421,
+      "optimal": {
+        "peak": 9816,
+        "steps": 18,
+        "front": 1,
+        "total": 219541,
+        "ms": 0.515
+      },
+      "midpoint": {
+        "peak": 12472,
+        "steps": 17,
+        "front": 1,
+        "total": 232790,
+        "ms": 0.369
+      },
+      "greedy": {
+        "peak": 14723,
+        "steps": 37,
+        "front": 1,
+        "total": 143618,
+        "ms": 0.185
+      }
+    },
+    {
+      "seed": 422,
+      "midpoint": {
+        "peak": 13937,
+        "steps": 27,
+        "front": 2,
+        "total": 251053,
+        "ms": 1.038
+      },
+      "greedy": {
+        "peak": 29190,
+        "steps": 43,
+        "front": 2,
+        "total": 294914,
+        "ms": 0.228
+      },
+      "optimal": {
+        "peak": 13937,
+        "steps": 20,
+        "front": 2,
+        "total": 344335,
+        "ms": 1.018
+      }
+    },
+    {
+      "seed": 423,
+      "greedy": {
+        "peak": 14343,
+        "steps": 47,
+        "front": 3,
+        "total": 119634,
+        "ms": 0.289
+      },
+      "optimal": {
+        "peak": 7675,
+        "steps": 21,
+        "front": 2,
+        "total": 158800,
+        "ms": 1.467
+      },
+      "midpoint": {
+        "peak": 11075,
+        "steps": 23,
+        "front": 2,
+        "total": 158559,
+        "ms": 1.287
+      }
+    },
+    {
+      "seed": 424,
+      "optimal": {
+        "peak": 7978,
+        "steps": 18,
+        "front": 4,
+        "total": 115643,
+        "ms": 1.475
+      },
+      "midpoint": {
+        "peak": 7978,
+        "steps": 18,
+        "front": 4,
+        "total": 115643,
+        "ms": 1.541
+      },
+      "greedy": {
+        "peak": 13440,
+        "steps": 39,
+        "front": 4,
+        "total": 74160,
+        "ms": 0.266
+      }
+    },
+    {
+      "seed": 425,
+      "midpoint": {
+        "peak": 12403,
+        "steps": 35,
+        "front": 4,
+        "total": 192828,
+        "ms": 1.198
+      },
+      "greedy": {
+        "peak": 12074,
+        "steps": 71,
+        "front": 3,
+        "total": 145648,
+        "ms": 0.115
+      },
+      "optimal": {
+        "peak": 12074,
+        "steps": 23,
+        "front": 4,
+        "total": 330904,
+        "ms": 1.041
+      }
+    },
+    {
+      "seed": 426,
+      "greedy": {
+        "peak": 25280,
+        "steps": 68,
+        "front": 6,
+        "total": 324460,
+        "ms": 0.133
+      },
+      "optimal": {
+        "peak": 11492,
+        "steps": 28,
+        "front": 2,
+        "total": 334690,
+        "ms": 1.217
+      },
+      "midpoint": {
+        "peak": 11492,
+        "steps": 41,
+        "front": 3,
+        "total": 263920,
+        "ms": 1.115
+      }
+    },
+    {
+      "seed": 427,
+      "optimal": {
+        "peak": 21927,
+        "steps": 22,
+        "front": 0,
+        "total": 692117,
+        "ms": 0.275
+      },
+      "midpoint": {
+        "peak": 27122,
+        "steps": 12,
+        "front": 0,
+        "total": 779197,
+        "ms": 0.435
+      },
+      "greedy": {
+        "peak": 25234,
+        "steps": 58,
+        "front": 0,
+        "total": 595550,
+        "ms": 0.139
+      }
+    },
+    {
+      "seed": 428,
+      "midpoint": {
+        "peak": 29703,
+        "steps": 4,
+        "front": 1,
+        "total": 888291,
+        "ms": 0.41
+      },
+      "greedy": {
+        "peak": 31635,
+        "steps": 41,
+        "front": 1,
+        "total": 375576,
+        "ms": 0.11
+      },
+      "optimal": {
+        "peak": 28974,
+        "steps": 5,
+        "front": 1,
+        "total": 815364,
+        "ms": 0.531
+      }
+    },
+    {
+      "seed": 429,
+      "greedy": {
+        "peak": 50431,
+        "steps": 49,
+        "front": 2,
+        "total": 462536,
+        "ms": 0.124
+      },
+      "optimal": {
+        "peak": 14426,
+        "steps": 17,
+        "front": 1,
+        "total": 410328,
+        "ms": 0.749
+      },
+      "midpoint": {
+        "peak": 18828,
+        "steps": 16,
+        "front": 1,
+        "total": 519882,
+        "ms": 0.529
+      }
+    },
+    {
+      "seed": 430,
+      "optimal": {
+        "peak": 9497,
+        "steps": 33,
+        "front": 2,
+        "total": 237636,
+        "ms": 0.819
+      },
+      "midpoint": {
+        "peak": 13448,
+        "steps": 36,
+        "front": 3,
+        "total": 282116,
+        "ms": 0.834
+      },
+      "greedy": {
+        "peak": 13541,
+        "steps": 64,
+        "front": 3,
+        "total": 218935,
+        "ms": 0.112
+      }
+    },
+    {
+      "seed": 431,
+      "midpoint": {
+        "peak": 6124,
+        "steps": 22,
+        "front": 0,
+        "total": 73213,
+        "ms": 0.887
+      },
+      "greedy": {
+        "peak": 10509,
+        "steps": 43,
+        "front": 1,
+        "total": 42856,
+        "ms": 0.118
+      },
+      "optimal": {
+        "peak": 4509,
+        "steps": 20,
+        "front": 0,
+        "total": 57266,
+        "ms": 0.808
+      }
+    },
+    {
+      "seed": 432,
+      "greedy": {
+        "peak": 36528,
+        "steps": 36,
+        "front": 5,
+        "total": 171605,
+        "ms": 0.156
+      },
+      "optimal": {
+        "peak": 8452,
+        "steps": 15,
+        "front": 5,
+        "total": 188836,
+        "ms": 1.231
+      },
+      "midpoint": {
+        "peak": 8452,
+        "steps": 15,
+        "front": 5,
+        "total": 188836,
+        "ms": 1.13
+      }
+    },
+    {
+      "seed": 433,
+      "optimal": {
+        "peak": 5744,
+        "steps": 27,
+        "front": 1,
+        "total": 81501,
+        "ms": 1.391
+      },
+      "midpoint": {
+        "peak": 6837,
+        "steps": 30,
+        "front": 0,
+        "total": 80289,
+        "ms": 1.369
+      },
+      "greedy": {
+        "peak": 8832,
+        "steps": 50,
+        "front": 6,
+        "total": 104138,
+        "ms": 0.187
+      }
+    },
+    {
+      "seed": 434,
+      "midpoint": {
+        "peak": 19806,
+        "steps": 26,
+        "front": 0,
+        "total": 510417,
+        "ms": 0.512
+      },
+      "greedy": {
+        "peak": 22973,
+        "steps": 64,
+        "front": 0,
+        "total": 424348,
+        "ms": 0.13
+      },
+      "optimal": {
+        "peak": 14731,
+        "steps": 30,
+        "front": 0,
+        "total": 406066,
+        "ms": 0.227
+      }
+    },
+    {
+      "seed": 435,
+      "greedy": {
+        "peak": 31053,
+        "steps": 64,
+        "front": 1,
+        "total": 389076,
+        "ms": 0.125
+      },
+      "optimal": {
+        "peak": 14848,
+        "steps": 23,
+        "front": 1,
+        "total": 387128,
+        "ms": 0.484
+      },
+      "midpoint": {
+        "peak": 21943,
+        "steps": 18,
+        "front": 1,
+        "total": 394446,
+        "ms": 0.485
+      }
+    },
+    {
+      "seed": 436,
+      "optimal": {
+        "peak": 15942,
+        "steps": 14,
+        "front": 2,
+        "total": 453993,
+        "ms": 0.73
+      },
+      "midpoint": {
+        "peak": 18339,
+        "steps": 21,
+        "front": 2,
+        "total": 261822,
+        "ms": 0.555
+      },
+      "greedy": {
+        "peak": 31149,
+        "steps": 39,
+        "front": 2,
+        "total": 647382,
+        "ms": 0.096
+      }
+    },
+    {
+      "seed": 437,
+      "midpoint": {
+        "peak": 13772,
+        "steps": 25,
+        "front": 2,
+        "total": 268894,
+        "ms": 0.604
+      },
+      "greedy": {
+        "peak": 32015,
+        "steps": 47,
+        "front": 3,
+        "total": 567889,
+        "ms": 0.101
+      },
+      "optimal": {
+        "peak": 13217,
+        "steps": 25,
+        "front": 2,
+        "total": 326492,
+        "ms": 0.764
+      }
+    },
+    {
+      "seed": 438,
+      "greedy": {
+        "peak": 19632,
+        "steps": 49,
+        "front": 4,
+        "total": 235671,
+        "ms": 0.136
+      },
+      "optimal": {
+        "peak": 7093,
+        "steps": 33,
+        "front": 1,
+        "total": 159413,
+        "ms": 0.841
+      },
+      "midpoint": {
+        "peak": 10190,
+        "steps": 36,
+        "front": 2,
+        "total": 158885,
+        "ms": 1.072
+      }
+    },
+    {
+      "seed": 439,
+      "optimal": {
+        "peak": 15893,
+        "steps": 20,
+        "front": 4,
+        "total": 509004,
+        "ms": 1.111
+      },
+      "midpoint": {
+        "peak": 19806,
+        "steps": 15,
+        "front": 1,
+        "total": 725219,
+        "ms": 1.135
+      },
+      "greedy": {
+        "peak": 18828,
+        "steps": 71,
+        "front": 5,
+        "total": 466883,
+        "ms": 0.243
+      }
+    },
+    {
+      "seed": 440,
+      "midpoint": {
+        "peak": 6697,
+        "steps": 23,
+        "front": 6,
+        "total": 65073,
+        "ms": 0.836
+      },
+      "greedy": {
+        "peak": 11189,
+        "steps": 42,
+        "front": 0,
+        "total": 68654,
+        "ms": 0.227
+      },
+      "optimal": {
+        "peak": 6697,
+        "steps": 23,
+        "front": 6,
+        "total": 65073,
+        "ms": 0.874
+      }
+    },
+    {
+      "seed": 441,
+      "greedy": {
+        "peak": 10604,
+        "steps": 41,
+        "front": 0,
+        "total": 93481,
+        "ms": 0.128
+      },
+      "optimal": {
+        "peak": 6993,
+        "steps": 31,
+        "front": 0,
+        "total": 101869,
+        "ms": 0.265
+      },
+      "midpoint": {
+        "peak": 7310,
+        "steps": 24,
+        "front": 0,
+        "total": 171690,
+        "ms": 0.286
+      }
+    },
+    {
+      "seed": 442,
+      "optimal": {
+        "peak": 16383,
+        "steps": 25,
+        "front": 1,
+        "total": 406126,
+        "ms": 0.603
+      },
+      "midpoint": {
+        "peak": 19317,
+        "steps": 24,
+        "front": 1,
+        "total": 448990,
+        "ms": 0.437
+      },
+      "greedy": {
+        "peak": 26694,
+        "steps": 37,
+        "front": 1,
+        "total": 565223,
+        "ms": 0.101
+      }
+    },
+    {
+      "seed": 443,
+      "midpoint": {
+        "peak": 11681,
+        "steps": 11,
+        "front": 1,
+        "total": 236802,
+        "ms": 0.449
+      },
+      "greedy": {
+        "peak": 6765,
+        "steps": 27,
+        "front": 1,
+        "total": 38651,
+        "ms": 0.149
+      },
+      "optimal": {
+        "peak": 6765,
+        "steps": 15,
+        "front": 1,
+        "total": 58041,
+        "ms": 0.675
+      }
+    },
+    {
+      "seed": 444,
+      "greedy": {
+        "peak": 18013,
+        "steps": 41,
+        "front": 1,
+        "total": 212524,
+        "ms": 0.159
+      },
+      "optimal": {
+        "peak": 7582,
+        "steps": 34,
+        "front": 3,
+        "total": 181195,
+        "ms": 0.686
+      },
+      "midpoint": {
+        "peak": 17176,
+        "steps": 32,
+        "front": 3,
+        "total": 228807,
+        "ms": 0.669
+      }
+    },
+    {
+      "seed": 445,
+      "optimal": {
+        "peak": 14426,
+        "steps": 24,
+        "front": 4,
+        "total": 464263,
+        "ms": 0.928
+      },
+      "midpoint": {
+        "peak": 17456,
+        "steps": 34,
+        "front": 4,
+        "total": 415148,
+        "ms": 0.784
+      },
+      "greedy": {
+        "peak": 27004,
+        "steps": 57,
+        "front": 4,
+        "total": 552877,
+        "ms": 0.102
+      }
+    },
+    {
+      "seed": 446,
+      "midpoint": {
+        "peak": 16897,
+        "steps": 20,
+        "front": 3,
+        "total": 403316,
+        "ms": 1.036
+      },
+      "greedy": {
+        "peak": 19130,
+        "steps": 60,
+        "front": 5,
+        "total": 254249,
+        "ms": 0.112
+      },
+      "optimal": {
+        "peak": 15451,
+        "steps": 17,
+        "front": 1,
+        "total": 431653,
+        "ms": 0.873
+      }
+    },
+    {
+      "seed": 447,
+      "greedy": {
+        "peak": 32267,
+        "steps": 70,
+        "front": 6,
+        "total": 396326,
+        "ms": 0.141
+      },
+      "optimal": {
+        "peak": 16480,
+        "steps": 24,
+        "front": 5,
+        "total": 483098,
+        "ms": 1.72
+      },
+      "midpoint": {
+        "peak": 19806,
+        "steps": 23,
+        "front": 5,
+        "total": 465645,
+        "ms": 1.563
+      }
+    },
+    {
+      "seed": 448,
+      "optimal": {
+        "peak": 16005,
+        "steps": 10,
+        "front": 0,
+        "total": 424277,
+        "ms": 0.26
+      },
+      "midpoint": {
+        "peak": 16005,
+        "steps": 10,
+        "front": 0,
+        "total": 424277,
+        "ms": 0.261
+      },
+      "greedy": {
+        "peak": 19971,
+        "steps": 36,
+        "front": 0,
+        "total": 159874,
+        "ms": 0.113
+      }
+    },
+    {
+      "seed": 449,
+      "midpoint": {
+        "peak": 32015,
+        "steps": 4,
+        "front": 1,
+        "total": 1051217,
+        "ms": 0.515
+      },
+      "greedy": {
+        "peak": 32395,
+        "steps": 38,
+        "front": 1,
+        "total": 578842,
+        "ms": 0.092
+      },
+      "optimal": {
+        "peak": 32015,
+        "steps": 4,
+        "front": 1,
+        "total": 1017024,
+        "ms": 0.452
+      }
+    },
+    {
+      "seed": 450,
+      "greedy": {
+        "peak": 18154,
+        "steps": 53,
+        "front": 2,
+        "total": 196068,
+        "ms": 0.136
+      },
+      "optimal": {
+        "peak": 12051,
+        "steps": 6,
+        "front": 2,
+        "total": 302855,
+        "ms": 0.976
+      },
+      "midpoint": {
+        "peak": 12051,
+        "steps": 17,
+        "front": 2,
+        "total": 213429,
+        "ms": 0.831
+      }
+    },
+    {
+      "seed": 451,
+      "optimal": {
+        "peak": 13683,
+        "steps": 29,
+        "front": 3,
+        "total": 385619,
+        "ms": 0.716
+      },
+      "midpoint": {
+        "peak": 15779,
+        "steps": 26,
+        "front": 3,
+        "total": 427564,
+        "ms": 0.889
+      },
+      "greedy": {
+        "peak": 25839,
+        "steps": 44,
+        "front": 3,
+        "total": 465891,
+        "ms": 0.107
+      }
+    },
+    {
+      "seed": 452,
+      "midpoint": {
+        "peak": 8547,
+        "steps": 28,
+        "front": 1,
+        "total": 198094,
+        "ms": 0.644
+      },
+      "greedy": {
+        "peak": 10700,
+        "steps": 47,
+        "front": 1,
+        "total": 72830,
+        "ms": 0.093
+      },
+      "optimal": {
+        "peak": 5230,
+        "steps": 37,
+        "front": 1,
+        "total": 49702,
+        "ms": 0.589
+      }
+    },
+    {
+      "seed": 453,
+      "greedy": {
+        "peak": 12470,
+        "steps": 46,
+        "front": 1,
+        "total": 84089,
+        "ms": 0.148
+      },
+      "optimal": {
+        "peak": 7116,
+        "steps": 24,
+        "front": 3,
+        "total": 96955,
+        "ms": 1.032
+      },
+      "midpoint": {
+        "peak": 8167,
+        "steps": 34,
+        "front": 2,
+        "total": 95532,
+        "ms": 1.096
+      }
+    },
+    {
+      "seed": 454,
+      "optimal": {
+        "peak": 11492,
+        "steps": 29,
+        "front": 6,
+        "total": 397416,
+        "ms": 1.048
+      },
+      "midpoint": {
+        "peak": 18434,
+        "steps": 25,
+        "front": 4,
+        "total": 425987,
+        "ms": 1.127
+      },
+      "greedy": {
+        "peak": 35550,
+        "steps": 67,
+        "front": 6,
+        "total": 465319,
+        "ms": 0.116
+      }
+    },
+    {
+      "seed": 455,
+      "midpoint": {
+        "peak": 26694,
+        "steps": 9,
+        "front": 0,
+        "total": 427003,
+        "ms": 0.521
+      },
+      "greedy": {
+        "peak": 26694,
+        "steps": 51,
+        "front": 0,
+        "total": 184800,
+        "ms": 0.097
+      },
+      "optimal": {
+        "peak": 26694,
+        "steps": 6,
+        "front": 0,
+        "total": 465187,
+        "ms": 0.465
+      }
+    },
+    {
+      "seed": 456,
+      "greedy": {
+        "peak": 28773,
+        "steps": 40,
+        "front": 1,
+        "total": 181700,
+        "ms": 0.257
+      },
+      "optimal": {
+        "peak": 9117,
+        "steps": 20,
+        "front": 1,
+        "total": 133342,
+        "ms": 0.916
+      },
+      "midpoint": {
+        "peak": 9117,
+        "steps": 20,
+        "front": 1,
+        "total": 133342,
+        "ms": 0.738
+      }
+    },
+    {
+      "seed": 457,
+      "optimal": {
+        "peak": 10633,
+        "steps": 21,
+        "front": 2,
+        "total": 322223,
+        "ms": 0.885
+      },
+      "midpoint": {
+        "peak": 15779,
+        "steps": 29,
+        "front": 2,
+        "total": 241975,
+        "ms": 0.887
+      },
+      "greedy": {
+        "peak": 16400,
+        "steps": 43,
+        "front": 2,
+        "total": 210084,
+        "ms": 0.205
+      }
+    },
+    {
+      "seed": 458,
+      "midpoint": {
+        "peak": 5950,
+        "steps": 41,
+        "front": 3,
+        "total": 64775,
+        "ms": 1.197
+      },
+      "greedy": {
+        "peak": 14153,
+        "steps": 49,
+        "front": 3,
+        "total": 117613,
+        "ms": 0.218
+      },
+      "optimal": {
+        "peak": 3986,
+        "steps": 44,
+        "front": 3,
+        "total": 45911,
+        "ms": 1.016
+      }
+    },
+    {
+      "seed": 459,
+      "greedy": {
+        "peak": 24861,
+        "steps": 46,
+        "front": 4,
+        "total": 587247,
+        "ms": 0.236
+      },
+      "optimal": {
+        "peak": 5719,
+        "steps": 41,
+        "front": 2,
+        "total": 83316,
+        "ms": 1.836
+      },
+      "midpoint": {
+        "peak": 8737,
+        "steps": 41,
+        "front": 3,
+        "total": 87276,
+        "ms": 1.571
+      }
+    },
+    {
+      "seed": 460,
+      "optimal": {
+        "peak": 5093,
+        "steps": 23,
+        "front": 0,
+        "total": 87952,
+        "ms": 0.896
+      },
+      "midpoint": {
+        "peak": 6898,
+        "steps": 37,
+        "front": 0,
+        "total": 65572,
+        "ms": 0.992
+      },
+      "greedy": {
+        "peak": 7058,
+        "steps": 46,
+        "front": 0,
+        "total": 57923,
+        "ms": 0.102
+      }
+    },
+    {
+      "seed": 461,
+      "midpoint": {
+        "peak": 7533,
+        "steps": 37,
+        "front": 4,
+        "total": 86917,
+        "ms": 0.853
+      },
+      "greedy": {
+        "peak": 11934,
+        "steps": 41,
+        "front": 4,
+        "total": 79271,
+        "ms": 0.371
+      },
+      "optimal": {
+        "peak": 6464,
+        "steps": 33,
+        "front": 4,
+        "total": 69900,
+        "ms": 0.884
+      }
+    },
+    {
+      "seed": 462,
+      "greedy": {
+        "peak": 21943,
+        "steps": 44,
+        "front": 0,
+        "total": 245420,
+        "ms": 0.132
+      },
+      "optimal": {
+        "peak": 21834,
+        "steps": 21,
+        "front": 0,
+        "total": 513779,
+        "ms": 0.341
+      },
+      "midpoint": {
+        "peak": 21943,
+        "steps": 20,
+        "front": 0,
+        "total": 342238,
+        "ms": 0.272
+      }
+    },
+    {
+      "seed": 463,
+      "optimal": {
+        "peak": 23604,
+        "steps": 17,
+        "front": 1,
+        "total": 767633,
+        "ms": 0.634
+      },
+      "midpoint": {
+        "peak": 27549,
+        "steps": 13,
+        "front": 1,
+        "total": 726126,
+        "ms": 0.449
+      },
+      "greedy": {
+        "peak": 34223,
+        "steps": 42,
+        "front": 1,
+        "total": 972612,
+        "ms": 0.108
+      }
+    },
+    {
+      "seed": 464,
+      "midpoint": {
+        "peak": 5586,
+        "steps": 27,
+        "front": 2,
+        "total": 58496,
+        "ms": 0.424
+      },
+      "greedy": {
+        "peak": 37203,
+        "steps": 22,
+        "front": 2,
+        "total": 735909,
+        "ms": 0.074
+      },
+      "optimal": {
+        "peak": 5586,
+        "steps": 27,
+        "front": 2,
+        "total": 58496,
+        "ms": 0.585
+      }
+    },
+    {
+      "seed": 465,
+      "greedy": {
+        "peak": 37825,
+        "steps": 58,
+        "front": 3,
+        "total": 491530,
+        "ms": 0.117
+      },
+      "optimal": {
+        "peak": 11492,
+        "steps": 34,
+        "front": 3,
+        "total": 250381,
+        "ms": 0.79
+      },
+      "midpoint": {
+        "peak": 11492,
+        "steps": 40,
+        "front": 3,
+        "total": 225698,
+        "ms": 0.725
+      }
+    },
+    {
+      "seed": 466,
+      "optimal": {
+        "peak": 15022,
+        "steps": 8,
+        "front": 2,
+        "total": 461952,
+        "ms": 1.119
+      },
+      "midpoint": {
+        "peak": 15720,
+        "steps": 15,
+        "front": 4,
+        "total": 252692,
+        "ms": 0.832
+      },
+      "greedy": {
+        "peak": 25554,
+        "steps": 55,
+        "front": 4,
+        "total": 188106,
+        "ms": 0.182
+      }
+    },
+    {
+      "seed": 467,
+      "midpoint": {
+        "peak": 12566,
+        "steps": 29,
+        "front": 5,
+        "total": 366151,
+        "ms": 1.134
+      },
+      "greedy": {
+        "peak": 32395,
+        "steps": 49,
+        "front": 5,
+        "total": 573952,
+        "ms": 0.099
+      },
+      "optimal": {
+        "peak": 10933,
+        "steps": 32,
+        "front": 5,
+        "total": 337412,
+        "ms": 1.083
+      }
+    },
+    {
+      "seed": 468,
+      "greedy": {
+        "peak": 27327,
+        "steps": 54,
+        "front": 1,
+        "total": 190484,
+        "ms": 0.155
+      },
+      "optimal": {
+        "peak": 17730,
+        "steps": 13,
+        "front": 2,
+        "total": 354929,
+        "ms": 1.081
+      },
+      "midpoint": {
+        "peak": 17826,
+        "steps": 22,
+        "front": 3,
+        "total": 270104,
+        "ms": 1.285
+      }
+    },
+    {
+      "seed": 469,
+      "optimal": {
+        "peak": 6504,
+        "steps": 21,
+        "front": 0,
+        "total": 118164,
+        "ms": 0.249
+      },
+      "midpoint": {
+        "peak": 11112,
+        "steps": 21,
+        "front": 0,
+        "total": 137066,
+        "ms": 0.307
+      },
+      "greedy": {
+        "peak": 11411,
+        "steps": 38,
+        "front": 0,
+        "total": 109937,
+        "ms": 0.094
+      }
+    },
+    {
+      "seed": 470,
+      "midpoint": {
+        "peak": 5079,
+        "steps": 22,
+        "front": 1,
+        "total": 48923,
+        "ms": 0.472
+      },
+      "greedy": {
+        "peak": 16748,
+        "steps": 36,
+        "front": 0,
+        "total": 107313,
+        "ms": 0.104
+      },
+      "optimal": {
+        "peak": 3511,
+        "steps": 18,
+        "front": 1,
+        "total": 26358,
+        "ms": 0.303
+      }
+    },
+    {
+      "seed": 471,
+      "greedy": {
+        "peak": 18618,
+        "steps": 59,
+        "front": 2,
+        "total": 255203,
+        "ms": 0.192
+      },
+      "optimal": {
+        "peak": 13472,
+        "steps": 25,
+        "front": 1,
+        "total": 380926,
+        "ms": 1.032
+      },
+      "midpoint": {
+        "peak": 13472,
+        "steps": 33,
+        "front": 1,
+        "total": 276855,
+        "ms": 1.074
+      }
+    },
+    {
+      "seed": 472,
+      "optimal": {
+        "peak": 4509,
+        "steps": 18,
+        "front": 2,
+        "total": 39372,
+        "ms": 1.351
+      },
+      "midpoint": {
+        "peak": 4509,
+        "steps": 18,
+        "front": 2,
+        "total": 39372,
+        "ms": 1.017
+      },
+      "greedy": {
+        "peak": 13287,
+        "steps": 34,
+        "front": 1,
+        "total": 34812,
+        "ms": 0.189
+      }
+    },
+    {
+      "seed": 473,
+      "midpoint": {
+        "peak": 19317,
+        "steps": 20,
+        "front": 3,
+        "total": 543705,
+        "ms": 1.408
+      },
+      "greedy": {
+        "peak": 26957,
+        "steps": 57,
+        "front": 4,
+        "total": 420640,
+        "ms": 0.166
+      },
+      "optimal": {
+        "peak": 11587,
+        "steps": 34,
+        "front": 4,
+        "total": 384334,
+        "ms": 1.149
+      }
+    },
+    {
+      "seed": 474,
+      "greedy": {
+        "peak": 29563,
+        "steps": 49,
+        "front": 5,
+        "total": 662588,
+        "ms": 0.232
+      },
+      "optimal": {
+        "peak": 12051,
+        "steps": 25,
+        "front": 3,
+        "total": 455760,
+        "ms": 2.002
+      },
+      "midpoint": {
+        "peak": 15220,
+        "steps": 32,
+        "front": 5,
+        "total": 418969,
+        "ms": 1.674
+      }
+    },
+    {
+      "seed": 475,
+      "optimal": {
+        "peak": 10461,
+        "steps": 27,
+        "front": 6,
+        "total": 262092,
+        "ms": 2.197
+      },
+      "midpoint": {
+        "peak": 12157,
+        "steps": 35,
+        "front": 5,
+        "total": 225806,
+        "ms": 1.292
+      },
+      "greedy": {
+        "peak": 27723,
+        "steps": 60,
+        "front": 6,
+        "total": 341491,
+        "ms": 0.099
+      }
+    },
+    {
+      "seed": 476,
+      "midpoint": {
+        "peak": 33155,
+        "steps": 3,
+        "front": 0,
+        "total": 1497664,
+        "ms": 0.249
+      },
+      "greedy": {
+        "peak": 45075,
+        "steps": 40,
+        "front": 0,
+        "total": 1065572,
+        "ms": 0.071
+      },
+      "optimal": {
+        "peak": 33155,
+        "steps": 3,
+        "front": 0,
+        "total": 1497664,
+        "ms": 0.223
+      }
+    },
+    {
+      "seed": 477,
+      "greedy": {
+        "peak": 38834,
+        "steps": 63,
+        "front": 1,
+        "total": 594177,
+        "ms": 0.137
+      },
+      "optimal": {
+        "peak": 12635,
+        "steps": 39,
+        "front": 1,
+        "total": 396625,
+        "ms": 0.465
+      },
+      "midpoint": {
+        "peak": 19317,
+        "steps": 36,
+        "front": 0,
+        "total": 514428,
+        "ms": 0.399
+      }
+    },
+    {
+      "seed": 478,
+      "optimal": {
+        "peak": 10933,
+        "steps": 24,
+        "front": 2,
+        "total": 265131,
+        "ms": 0.755
+      },
+      "midpoint": {
+        "peak": 13730,
+        "steps": 28,
+        "front": 2,
+        "total": 252253,
+        "ms": 0.565
+      },
+      "greedy": {
+        "peak": 26694,
+        "steps": 43,
+        "front": 2,
+        "total": 328676,
+        "ms": 0.091
+      }
+    },
+    {
+      "seed": 479,
+      "midpoint": {
+        "peak": 15893,
+        "steps": 25,
+        "front": 3,
+        "total": 333197,
+        "ms": 0.61
+      },
+      "greedy": {
+        "peak": 33155,
+        "steps": 36,
+        "front": 3,
+        "total": 919321,
+        "ms": 0.077
+      },
+      "optimal": {
+        "peak": 12051,
+        "steps": 29,
+        "front": 2,
+        "total": 321809,
+        "ms": 0.807
+      }
+    },
+    {
+      "seed": 480,
+      "greedy": {
+        "peak": 20597,
+        "steps": 29,
+        "front": 4,
+        "total": 139006,
+        "ms": 0.105
+      },
+      "optimal": {
+        "peak": 8164,
+        "steps": 16,
+        "front": 4,
+        "total": 87747,
+        "ms": 0.889
+      },
+      "midpoint": {
+        "peak": 8164,
+        "steps": 16,
+        "front": 4,
+        "total": 87747,
+        "ms": 0.944
+      }
+    },
+    {
+      "seed": 481,
+      "optimal": {
+        "peak": 12051,
+        "steps": 21,
+        "front": 4,
+        "total": 293473,
+        "ms": 1.017
+      },
+      "midpoint": {
+        "peak": 12051,
+        "steps": 31,
+        "front": 4,
+        "total": 175489,
+        "ms": 1.068
+      },
+      "greedy": {
+        "peak": 14469,
+        "steps": 58,
+        "front": 5,
+        "total": 189471,
+        "ms": 0.091
+      }
+    },
+    {
+      "seed": 482,
+      "midpoint": {
+        "peak": 15011,
+        "steps": 28,
+        "front": 5,
+        "total": 403211,
+        "ms": 0.968
+      },
+      "greedy": {
+        "peak": 30869,
+        "steps": 63,
+        "front": 5,
+        "total": 395198,
+        "ms": 0.222
+      },
+      "optimal": {
+        "peak": 13012,
+        "steps": 31,
+        "front": 5,
+        "total": 376191,
+        "ms": 0.931
+      }
+    },
+    {
+      "seed": 483,
+      "greedy": {
+        "peak": 32756,
+        "steps": 56,
+        "front": 0,
+        "total": 428086,
+        "ms": 0.162
+      },
+      "optimal": {
+        "peak": 17361,
+        "steps": 16,
+        "front": 0,
+        "total": 452781,
+        "ms": 0.286
+      },
+      "midpoint": {
+        "peak": 18828,
+        "steps": 16,
+        "front": 0,
+        "total": 504651,
+        "ms": 0.318
+      }
+    },
+    {
+      "seed": 484,
+      "optimal": {
+        "peak": 14661,
+        "steps": 18,
+        "front": 1,
+        "total": 365911,
+        "ms": 0.601
+      },
+      "midpoint": {
+        "peak": 16860,
+        "steps": 12,
+        "front": 1,
+        "total": 376505,
+        "ms": 0.411
+      },
+      "greedy": {
+        "peak": 16860,
+        "steps": 58,
+        "front": 1,
+        "total": 161391,
+        "ms": 0.082
+      }
+    },
+    {
+      "seed": 485,
+      "midpoint": {
+        "peak": 20250,
+        "steps": 18,
+        "front": 2,
+        "total": 317028,
+        "ms": 0.434
+      },
+      "greedy": {
+        "peak": 32775,
+        "steps": 37,
+        "front": 2,
+        "total": 335182,
+        "ms": 0.075
+      },
+      "optimal": {
+        "peak": 19806,
+        "steps": 8,
+        "front": 2,
+        "total": 542388,
+        "ms": 0.601
+      }
+    },
+    {
+      "seed": 486,
+      "greedy": {
+        "peak": 39677,
+        "steps": 53,
+        "front": 3,
+        "total": 510556,
+        "ms": 0.106
+      },
+      "optimal": {
+        "peak": 11774,
+        "steps": 32,
+        "front": 3,
+        "total": 329080,
+        "ms": 0.753
+      },
+      "midpoint": {
+        "peak": 15451,
+        "steps": 33,
+        "front": 3,
+        "total": 331565,
+        "ms": 0.751
+      }
+    },
+    {
+      "seed": 487,
+      "optimal": {
+        "peak": 12985,
+        "steps": 26,
+        "front": 4,
+        "total": 362811,
+        "ms": 1.004
+      },
+      "midpoint": {
+        "peak": 16872,
+        "steps": 33,
+        "front": 2,
+        "total": 297964,
+        "ms": 0.81
+      },
+      "greedy": {
+        "peak": 26398,
+        "steps": 51,
+        "front": 4,
+        "total": 588603,
+        "ms": 0.082
+      }
+    },
+    {
+      "seed": 488,
+      "midpoint": {
+        "peak": 5438,
+        "steps": 25,
+        "front": 5,
+        "total": 50535,
+        "ms": 0.911
+      },
+      "greedy": {
+        "peak": 13076,
+        "steps": 44,
+        "front": 5,
+        "total": 70291,
+        "ms": 0.076
+      },
+      "optimal": {
+        "peak": 5438,
+        "steps": 25,
+        "front": 5,
+        "total": 50535,
+        "ms": 0.756
+      }
+    },
+    {
+      "seed": 489,
+      "greedy": {
+        "peak": 21974,
+        "steps": 71,
+        "front": 6,
+        "total": 272493,
+        "ms": 0.111
+      },
+      "optimal": {
+        "peak": 11492,
+        "steps": 29,
+        "front": 6,
+        "total": 299168,
+        "ms": 1.26
+      },
+      "midpoint": {
+        "peak": 11492,
+        "steps": 46,
+        "front": 6,
+        "total": 206003,
+        "ms": 1.217
+      }
+    },
+    {
+      "seed": 490,
+      "optimal": {
+        "peak": 23324,
+        "steps": 15,
+        "front": 0,
+        "total": 657545,
+        "ms": 0.266
+      },
+      "midpoint": {
+        "peak": 27549,
+        "steps": 8,
+        "front": 0,
+        "total": 781676,
+        "ms": 0.251
+      },
+      "greedy": {
+        "peak": 27549,
+        "steps": 35,
+        "front": 0,
+        "total": 574005,
+        "ms": 0.087
+      }
+    },
+    {
+      "seed": 491,
+      "midpoint": {
+        "peak": 25348,
+        "steps": 8,
+        "front": 1,
+        "total": 620365,
+        "ms": 0.459
+      },
+      "greedy": {
+        "peak": 44469,
+        "steps": 42,
+        "front": 1,
+        "total": 873317,
+        "ms": 0.073
+      },
+      "optimal": {
+        "peak": 24794,
+        "steps": 10,
+        "front": 1,
+        "total": 581941,
+        "ms": 0.541
+      }
+    },
+    {
+      "seed": 492,
+      "greedy": {
+        "peak": 21943,
+        "steps": 47,
+        "front": 2,
+        "total": 432929,
+        "ms": 0.099
+      },
+      "optimal": {
+        "peak": 12051,
+        "steps": 28,
+        "front": 2,
+        "total": 324980,
+        "ms": 0.515
+      },
+      "midpoint": {
+        "peak": 15011,
+        "steps": 22,
+        "front": 2,
+        "total": 373207,
+        "ms": 0.512
+      }
+    },
+    {
+      "seed": 493,
+      "optimal": {
+        "peak": 11518,
+        "steps": 32,
+        "front": 2,
+        "total": 365991,
+        "ms": 0.79
+      },
+      "midpoint": {
+        "peak": 13392,
+        "steps": 39,
+        "front": 2,
+        "total": 309676,
+        "ms": 0.724
+      },
+      "greedy": {
+        "peak": 29307,
+        "steps": 63,
+        "front": 3,
+        "total": 445365,
+        "ms": 0.094
+      }
+    },
+    {
+      "seed": 494,
+      "midpoint": {
+        "peak": 10933,
+        "steps": 32,
+        "front": 4,
+        "total": 228941,
+        "ms": 0.717
+      },
+      "greedy": {
+        "peak": 42047,
+        "steps": 52,
+        "front": 4,
+        "total": 541462,
+        "ms": 0.11
+      },
+      "optimal": {
+        "peak": 10933,
+        "steps": 24,
+        "front": 4,
+        "total": 278539,
+        "ms": 0.829
+      }
+    },
+    {
+      "seed": 495,
+      "greedy": {
+        "peak": 12680,
+        "steps": 52,
+        "front": 5,
+        "total": 164809,
+        "ms": 0.147
+      },
+      "optimal": {
+        "peak": 11492,
+        "steps": 21,
+        "front": 3,
+        "total": 247590,
+        "ms": 1.188
+      },
+      "midpoint": {
+        "peak": 11492,
+        "steps": 31,
+        "front": 3,
+        "total": 211987,
+        "ms": 1.106
+      }
+    },
+    {
+      "seed": 496,
+      "optimal": {
+        "peak": 0,
+        "steps": 24,
+        "front": 0,
+        "total": 0,
+        "ms": 1.016
+      },
+      "midpoint": {
+        "peak": 0,
+        "steps": 24,
+        "front": 0,
+        "total": 0,
+        "ms": 0.835
+      },
+      "greedy": {
+        "peak": 1546,
+        "steps": 22,
+        "front": 1,
+        "total": 5262,
+        "ms": 0.083
+      }
+    },
+    {
+      "seed": 497,
+      "midpoint": {
+        "peak": 33155,
+        "steps": 7,
+        "front": 0,
+        "total": 987017,
+        "ms": 0.236
+      },
+      "greedy": {
+        "peak": 33155,
+        "steps": 29,
+        "front": 0,
+        "total": 767542,
+        "ms": 0.088
+      },
+      "optimal": {
+        "peak": 33155,
+        "steps": 4,
+        "front": 0,
+        "total": 1315672,
+        "ms": 0.408
+      }
+    },
+    {
+      "seed": 498,
+      "greedy": {
+        "peak": 21943,
+        "steps": 41,
+        "front": 1,
+        "total": 572408,
+        "ms": 0.109
+      },
+      "optimal": {
+        "peak": 14661,
+        "steps": 34,
+        "front": 0,
+        "total": 432250,
+        "ms": 0.465
+      },
+      "midpoint": {
+        "peak": 20295,
+        "steps": 28,
+        "front": 1,
+        "total": 557789,
+        "ms": 0.443
+      }
+    },
+    {
+      "seed": 499,
+      "optimal": {
+        "peak": 10933,
+        "steps": 22,
+        "front": 2,
+        "total": 286856,
+        "ms": 0.573
+      },
+      "midpoint": {
+        "peak": 18015,
+        "steps": 22,
+        "front": 1,
+        "total": 295320,
+        "ms": 0.646
+      },
+      "greedy": {
+        "peak": 26694,
+        "steps": 28,
+        "front": 2,
+        "total": 571370,
+        "ms": 0.087
+      }
+    },
+    {
+      "seed": 500,
+      "midpoint": {
+        "peak": 10827,
+        "steps": 16,
+        "front": 0,
+        "total": 146667,
+        "ms": 0.497
+      },
+      "greedy": {
+        "peak": 10509,
+        "steps": 36,
+        "front": 0,
+        "total": 74230,
+        "ms": 0.074
+      },
+      "optimal": {
+        "peak": 8278,
+        "steps": 17,
+        "front": 0,
+        "total": 129694,
+        "ms": 0.494
+      }
+    },
+    {
+      "seed": 501,
+      "greedy": {
+        "peak": 25839,
+        "steps": 55,
+        "front": 4,
+        "total": 498078,
+        "ms": 0.102
+      },
+      "optimal": {
+        "peak": 11492,
+        "steps": 30,
+        "front": 3,
+        "total": 371995,
+        "ms": 1.018
+      },
+      "midpoint": {
+        "peak": 17456,
+        "steps": 22,
+        "front": 3,
+        "total": 433224,
+        "ms": 0.816
+      }
+    },
+    {
+      "seed": 502,
+      "optimal": {
+        "peak": 12051,
+        "steps": 28,
+        "front": 2,
+        "total": 353590,
+        "ms": 1.082
+      },
+      "midpoint": {
+        "peak": 12051,
+        "steps": 41,
+        "front": 3,
+        "total": 328600,
+        "ms": 0.896
+      },
+      "greedy": {
+        "peak": 27549,
+        "steps": 49,
+        "front": 5,
+        "total": 648480,
+        "ms": 0.096
+      }
+    },
+    {
+      "seed": 503,
+      "midpoint": {
+        "peak": 12985,
+        "steps": 40,
+        "front": 4,
+        "total": 316425,
+        "ms": 1.113
+      },
+      "greedy": {
+        "peak": 22514,
+        "steps": 64,
+        "front": 6,
+        "total": 422721,
+        "ms": 0.125
+      },
+      "optimal": {
+        "peak": 11632,
+        "steps": 26,
+        "front": 3,
+        "total": 374014,
+        "ms": 1.297
+      }
+    },
+    {
+      "seed": 504,
+      "greedy": {
+        "peak": 11844,
+        "steps": 38,
+        "front": 0,
+        "total": 111019,
+        "ms": 0.117
+      },
+      "optimal": {
+        "peak": 2053,
+        "steps": 35,
+        "front": 0,
+        "total": 10262,
+        "ms": 0.262
+      },
+      "midpoint": {
+        "peak": 2053,
+        "steps": 35,
+        "front": 0,
+        "total": 10262,
+        "ms": 0.284
+      }
+    },
+    {
+      "seed": 505,
+      "optimal": {
+        "peak": 11308,
+        "steps": 26,
+        "front": 1,
+        "total": 229371,
+        "ms": 0.386
+      },
+      "midpoint": {
+        "peak": 16005,
+        "steps": 22,
+        "front": 1,
+        "total": 223736,
+        "ms": 0.386
+      },
+      "greedy": {
+        "peak": 16005,
+        "steps": 58,
+        "front": 1,
+        "total": 132081,
+        "ms": 0.083
+      }
+    },
+    {
+      "seed": 506,
+      "midpoint": {
+        "peak": 12286,
+        "steps": 24,
+        "front": 1,
+        "total": 228275,
+        "ms": 0.669
+      },
+      "greedy": {
+        "peak": 19505,
+        "steps": 41,
+        "front": 1,
+        "total": 134114,
+        "ms": 0.133
+      },
+      "optimal": {
+        "peak": 12286,
+        "steps": 13,
+        "front": 1,
+        "total": 293891,
+        "ms": 0.455
+      }
+    },
+    {
+      "seed": 507,
+      "greedy": {
+        "peak": 25280,
+        "steps": 50,
+        "front": 3,
+        "total": 374159,
+        "ms": 0.123
+      },
+      "optimal": {
+        "peak": 12051,
+        "steps": 24,
+        "front": 2,
+        "total": 294124,
+        "ms": 1.521
+      },
+      "midpoint": {
+        "peak": 13544,
+        "steps": 35,
+        "front": 3,
+        "total": 242598,
+        "ms": 0.987
+      }
+    },
+    {
+      "seed": 508,
+      "optimal": {
+        "peak": 16860,
+        "steps": 14,
+        "front": 2,
+        "total": 409482,
+        "ms": 0.815
+      },
+      "midpoint": {
+        "peak": 19806,
+        "steps": 15,
+        "front": 1,
+        "total": 448329,
+        "ms": 0.872
+      },
+      "greedy": {
+        "peak": 33289,
+        "steps": 58,
+        "front": 2,
+        "total": 316243,
+        "ms": 0.089
+      }
+    },
+    {
+      "seed": 509,
+      "midpoint": {
+        "peak": 12470,
+        "steps": 11,
+        "front": 1,
+        "total": 233688,
+        "ms": 0.74
+      },
+      "greedy": {
+        "peak": 18711,
+        "steps": 35,
+        "front": 1,
+        "total": 99254,
+        "ms": 0.143
+      },
+      "optimal": {
+        "peak": 10260,
+        "steps": 16,
+        "front": 4,
+        "total": 230272,
+        "ms": 1.002
+      }
+    },
+    {
+      "seed": 510,
+      "greedy": {
+        "peak": 23371,
+        "steps": 31,
+        "front": 6,
+        "total": 583367,
+        "ms": 0.103
+      },
+      "optimal": {
+        "peak": 2110,
+        "steps": 37,
+        "front": 4,
+        "total": 21668,
+        "ms": 1.316
+      },
+      "midpoint": {
+        "peak": 5554,
+        "steps": 30,
+        "front": 3,
+        "total": 48266,
+        "ms": 1.272
+      }
+    },
+    {
+      "seed": 511,
+      "optimal": {
+        "peak": 25839,
+        "steps": 5,
+        "front": 0,
+        "total": 784455,
+        "ms": 0.352
+      },
+      "midpoint": {
+        "peak": 25839,
+        "steps": 9,
+        "front": 0,
+        "total": 663035,
+        "ms": 0.32
+      },
+      "greedy": {
+        "peak": 42396,
+        "steps": 48,
+        "front": 0,
+        "total": 727827,
+        "ms": 0.081
+      }
+    },
+    {
+      "seed": 512,
+      "midpoint": {
+        "peak": 22894,
+        "steps": 4,
+        "front": 1,
+        "total": 837042,
+        "ms": 0.348
+      },
+      "greedy": {
+        "peak": 22894,
+        "steps": 20,
+        "front": 1,
+        "total": 425814,
+        "ms": 0.07
+      },
+      "optimal": {
+        "peak": 22894,
+        "steps": 4,
+        "front": 1,
+        "total": 837042,
+        "ms": 0.512
+      }
+    },
+    {
+      "seed": 513,
+      "greedy": {
+        "peak": 18760,
+        "steps": 50,
+        "front": 2,
+        "total": 283459,
+        "ms": 0.105
+      },
+      "optimal": {
+        "peak": 12051,
+        "steps": 13,
+        "front": 1,
+        "total": 343833,
+        "ms": 0.611
+      },
+      "midpoint": {
+        "peak": 12051,
+        "steps": 28,
+        "front": 1,
+        "total": 195699,
+        "ms": 0.489
+      }
+    },
+    {
+      "seed": 514,
+      "optimal": {
+        "peak": 10260,
+        "steps": 18,
+        "front": 3,
+        "total": 172777,
+        "ms": 0.767
+      },
+      "midpoint": {
+        "peak": 11492,
+        "steps": 32,
+        "front": 3,
+        "total": 111476,
+        "ms": 0.653
+      },
+      "greedy": {
+        "peak": 32825,
+        "steps": 20,
+        "front": 3,
+        "total": 1256885,
+        "ms": 0.076
+      }
+    },
+    {
+      "seed": 515,
+      "midpoint": {
+        "peak": 10700,
+        "steps": 28,
+        "front": 1,
+        "total": 101303,
+        "ms": 0.704
+      },
+      "greedy": {
+        "peak": 14659,
+        "steps": 47,
+        "front": 3,
+        "total": 95495,
+        "ms": 0.089
+      },
+      "optimal": {
+        "peak": 10700,
+        "steps": 17,
+        "front": 1,
+        "total": 213981,
+        "ms": 0.925
+      }
+    },
+    {
+      "seed": 516,
+      "greedy": {
+        "peak": 19915,
+        "steps": 49,
+        "front": 0,
+        "total": 115143,
+        "ms": 0.112
+      },
+      "optimal": {
+        "peak": 7027,
+        "steps": 18,
+        "front": 0,
+        "total": 115917,
+        "ms": 0.852
+      },
+      "midpoint": {
+        "peak": 12284,
+        "steps": 16,
+        "front": 1,
+        "total": 147850,
+        "ms": 1.104
+      }
+    },
+    {
+      "seed": 517,
+      "optimal": {
+        "peak": 16005,
+        "steps": 17,
+        "front": 4,
+        "total": 483316,
+        "ms": 1.197
+      },
+      "midpoint": {
+        "peak": 19806,
+        "steps": 10,
+        "front": 2,
+        "total": 651725,
+        "ms": 1.084
+      },
+      "greedy": {
+        "peak": 53225,
+        "steps": 64,
+        "front": 6,
+        "total": 443270,
+        "ms": 0.107
+      }
+    },
+    {
+      "seed": 518,
+      "midpoint": {
+        "peak": 14420,
+        "steps": 21,
+        "front": 0,
+        "total": 203980,
+        "ms": 0.226
+      },
+      "greedy": {
+        "peak": 19473,
+        "steps": 43,
+        "front": 0,
+        "total": 200175,
+        "ms": 0.073
+      },
+      "optimal": {
+        "peak": 14420,
+        "steps": 13,
+        "front": 0,
+        "total": 355661,
+        "ms": 0.404
+      }
+    },
+    {
+      "seed": 519,
+      "greedy": {
+        "peak": 14295,
+        "steps": 46,
+        "front": 1,
+        "total": 91340,
+        "ms": 0.141
+      },
+      "optimal": {
+        "peak": 6298,
+        "steps": 32,
+        "front": 1,
+        "total": 98104,
+        "ms": 0.481
+      },
+      "midpoint": {
+        "peak": 7217,
+        "steps": 33,
+        "front": 0,
+        "total": 106623,
+        "ms": 0.45
+      }
+    },
+    {
+      "seed": 520,
+      "optimal": {
+        "peak": 11867,
+        "steps": 17,
+        "front": 2,
+        "total": 145278,
+        "ms": 0.604
+      },
+      "midpoint": {
+        "peak": 11867,
+        "steps": 17,
+        "front": 2,
+        "total": 145278,
+        "ms": 0.747
+      },
+      "greedy": {
+        "peak": 18729,
+        "steps": 35,
+        "front": 2,
+        "total": 110428,
+        "ms": 0.14
+      }
+    },
+    {
+      "seed": 521,
+      "midpoint": {
+        "peak": 20295,
+        "steps": 30,
+        "front": 3,
+        "total": 438910,
+        "ms": 0.625
+      },
+      "greedy": {
+        "peak": 25676,
+        "steps": 59,
+        "front": 3,
+        "total": 439405,
+        "ms": 0.075
+      },
+      "optimal": {
+        "peak": 12403,
+        "steps": 31,
+        "front": 3,
+        "total": 433696,
+        "ms": 0.715
+      }
+    },
+    {
+      "seed": 522,
+      "greedy": {
+        "peak": 28075,
+        "steps": 53,
+        "front": 4,
+        "total": 196537,
+        "ms": 0.111
+      },
+      "optimal": {
+        "peak": 14426,
+        "steps": 16,
+        "front": 3,
+        "total": 384870,
+        "ms": 1.039
+      },
+      "midpoint": {
+        "peak": 14426,
+        "steps": 25,
+        "front": 3,
+        "total": 271276,
+        "ms": 0.852
+      }
+    },
+    {
+      "seed": 523,
+      "optimal": {
+        "peak": 11888,
+        "steps": 33,
+        "front": 5,
+        "total": 393385,
+        "ms": 1.302
+      },
+      "midpoint": {
+        "peak": 18339,
+        "steps": 29,
+        "front": 4,
+        "total": 453269,
+        "ms": 1.127
+      },
+      "greedy": {
+        "peak": 27122,
+        "steps": 52,
+        "front": 5,
+        "total": 490518,
+        "ms": 0.219
+      }
+    },
+    {
+      "seed": 524,
+      "midpoint": {
+        "peak": 15500,
+        "steps": 32,
+        "front": 5,
+        "total": 373884,
+        "ms": 0.845
+      },
+      "greedy": {
+        "peak": 23045,
+        "steps": 61,
+        "front": 4,
+        "total": 418102,
+        "ms": 0.074
+      },
+      "optimal": {
+        "peak": 11492,
+        "steps": 32,
+        "front": 5,
+        "total": 363766,
+        "ms": 1.13
+      }
+    },
+    {
+      "seed": 525,
+      "greedy": {
+        "peak": 19806,
+        "steps": 48,
+        "front": 0,
+        "total": 241038,
+        "ms": 0.125
+      },
+      "optimal": {
+        "peak": 18248,
+        "steps": 14,
+        "front": 0,
+        "total": 348887,
+        "ms": 0.312
+      },
+      "midpoint": {
+        "peak": 19568,
+        "steps": 16,
+        "front": 0,
+        "total": 292421,
+        "ms": 0.277
+      }
+    },
+    {
+      "seed": 526,
+      "optimal": {
+        "peak": 16524,
+        "steps": 23,
+        "front": 1,
+        "total": 427862,
+        "ms": 0.53
+      },
+      "midpoint": {
+        "peak": 23136,
+        "steps": 13,
+        "front": 1,
+        "total": 569263,
+        "ms": 0.526
+      },
+      "greedy": {
+        "peak": 24984,
+        "steps": 30,
+        "front": 1,
+        "total": 464313,
+        "ms": 0.103
+      }
+    },
+    {
+      "seed": 527,
+      "midpoint": {
+        "peak": 8793,
+        "steps": 16,
+        "front": 2,
+        "total": 196142,
+        "ms": 0.477
+      },
+      "greedy": {
+        "peak": 10352,
+        "steps": 51,
+        "front": 2,
+        "total": 79140,
+        "ms": 0.08
+      },
+      "optimal": {
+        "peak": 7533,
+        "steps": 23,
+        "front": 2,
+        "total": 164920,
+        "ms": 0.491
+      }
+    },
+    {
+      "seed": 528,
+      "greedy": {
+        "peak": 15451,
+        "steps": 54,
+        "front": 3,
+        "total": 98248,
+        "ms": 0.102
+      },
+      "optimal": {
+        "peak": 7091,
+        "steps": 37,
+        "front": 2,
+        "total": 85088,
+        "ms": 0.927
+      },
+      "midpoint": {
+        "peak": 7091,
+        "steps": 37,
+        "front": 2,
+        "total": 85088,
+        "ms": 0.662
+      }
+    }
+  ]
+}
