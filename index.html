@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>CadencePath · Cycling shift planner</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap row">
+        <div class="brand">
+          <svg width="37" height="37" viewBox="0 0 40 40" aria-hidden="true">
+            <path
+              fill="#f7562a"
+              d="M0 30 16 8h9L9 30zm16 0 13-18 5 8-7 10zM32 30l5-7 3 7z"
+            /></svg
+          >CadencePath
+        </div>
+        <nav>
+          <button id="help" data-zh="读图指南">Guide</button
+          ><button id="lang">简体中文</button>
+        </nav>
+      </div>
+    </header>
+    <main class="wrap" id="studio">
+      <div class="row" id="intro">
+        <div>
+          <div id="origin" class="eyebrow"></div>
+          <h1 data-zh="换挡规划">Shift planner</h1>
+        </div>
+        <div class="actions">
+          <button id="edit" data-zh="编辑路线">Edit ride</button
+          ><button id="sheet" class="primary" data-zh="↓ 换挡表 CSV">
+            ↓ Shift card CSV
+          </button>
+        </div>
+      </div>
+      <div id="layout">
+        <section id="plot">
+          <div class="row">
+            <h2 data-zh="踏频范围">Cadence envelope</h2>
+            <span id="unit">RPM</span>
+          </div>
+          <div id="selectors"></div>
+          <div id="chart"></div>
+          <div id="legend"></div>
+          <div id="scrub" class="row">
+            <button id="prev" aria-label="Previous stage">←</button
+            ><input
+              id="slider"
+              aria-label="Stage"
+              type="range"
+              min="1"
+              value="8"
+            /><button id="next" aria-label="Next stage">→</button>
+          </div>
+        </section>
+        <section id="detail">
+          <div class="row">
+            <h2 id="stage"></h2>
+            <span id="mode"></span>
+          </div>
+          <div id="drive"></div>
+          <div id="cue" aria-live="polite"></div>
+          <div id="numbers"></div>
+          <label for="entry" data-zh="本段换挡限制">Shift on entry</label
+          ><select id="entry"></select>
+        </section>
+      </div>
+      <section id="control">
+        <div class="row">
+          <h2 data-zh="前盘换挡上限">Front shift limit</h2>
+          <label for="cap" data-zh="最多">Allow up to</label
+          ><select id="cap"></select>
+        </div>
+        <div id="curve"></div>
+        <p id="why"></p>
+      </section>
+      <section id="compare">
+        <h2 data-zh="全程对比">Whole ride</h2>
+        <div id="table" class="scroll" role="region" tabindex="0"></div>
+        <p id="about"></p>
+      </section>
+      <section id="stages">
+        <div class="row">
+          <h2 data-zh="分段换挡表">Shift card</h2>
+          <button id="worst" data-zh="定位最差路段">Jump to worst</button>
+        </div>
+        <div id="pages" hidden>
+          <button id="earlier" data-zh="上一页">Previous</button
+          ><span id="range"></span
+          ><button id="later" data-zh="下一页">Next</button>
+        </div>
+        <div id="card" class="scroll" role="region" tabindex="0"></div>
+      </section>
+      <footer>
+        <p data-zh="数据只在浏览器内处理。刷新恢复样例，请先保存修改。">
+          Runs in your browser. Save your edits before reloading the example.
+        </p>
+        <div class="actions">
+          <button id="csv" data-zh="路线 CSV">Ride CSV</button
+          ><button id="export" data-zh="报告 JSON">Report JSON</button>
+        </div>
+      </footer>
+    </main>
+    <dialog id="guide" aria-labelledby="guideTitle">
+      <form method="dialog">
+        <button class="close" aria-label="Close">×</button>
+      </form>
+      <div id="copy"></div>
+    </dialog>
+    <dialog id="editor" aria-labelledby="editTitle">
+      <form method="dialog">
+        <button class="close" aria-label="Close">×</button>
+      </form>
+      <h2 id="editTitle" data-zh="编辑路线与传动">Ride &amp; drivetrain</h2>
+      <div id="fields"></div>
+      <label for="text" data-zh="每行填写最低速度、最高速度（km/h）、换挡权限"
+        >Min km/h, max km/h, entry mode</label
+      >
+      <textarea id="text" spellcheck="false"></textarea>
+      <p data-zh="open 可换前盘，rear 仅后拨，hold 保持。起步自由选挡。">
+        Use open, rear or hold. The first gear is free.
+      </p>
+      <label for="file" data-zh="导入完整 CSV">Import a full CSV</label
+      ><input type="file" id="file" accept=".csv,text/csv" />
+      <p role="status" id="message"></p>
+      <div class="actions">
+        <button id="reset" data-zh="载入样例">Load example</button
+        ><button id="apply" class="primary" data-zh="重新计算">
+          Recalculate
+        </button>
+      </div>
+    </dialog>
+    <script type="module" src="./app.mjs"></script>
+  </body>
+</html>
