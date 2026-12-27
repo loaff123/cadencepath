@@ -1,6 +1,6 @@
 # CadencePath
 
-[简体中文](#简体中文)
+[Open CadencePath](https://loaff123.github.io/cadencepath/) · [简体中文](#简体中文)
 
 On the example climb, limiting front shifts to zero puts the worst stage 24.794 rpm outside a 78–96 rpm target. With two front changes, that drops to 9.536 rpm. CadencePath finds the gear sequence behind those numbers, including where to shift **before** a section that requires staying in gear.
 
